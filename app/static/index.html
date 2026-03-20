@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Riverwood Voice Agent</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h2>Riverwood AI Call Assistant</h2>
+
+<button id="startBtn">Start Call</button>
+
+<div id="status">Status: Waiting</div>
+
+<!-- 🔥 Audio unlock script -->
+<script>
+document.addEventListener("click", () => {
+    const audio = new Audio();
+    audio.play().catch(() => {});
+}, { once: true });
+</script>
+
+<script src="/static/call.js"></script>
+
+</body>
+</html>
